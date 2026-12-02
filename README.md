@@ -24,6 +24,10 @@ Execute the necessary commands/batch file for the desired output.
 ## Exercise 1: Basic Directory and File Operations
 Create a directory named "my-folder"
 
+<img width="960" height="877" alt="Screenshot 2026-12-02 105708" src="https://github.com/user-attachments/assets/7dde4791-9c4a-41d4-b931-d1d00d89e6c1" />
+
+
+
 ## COMMAND AND OUTPUT
 
 Remove the directory "my-folder"
@@ -31,35 +35,72 @@ Remove the directory "my-folder"
 ## COMMAND AND OUTPUT
 
 
+<img width="935" height="357" alt="Screenshot 2026-12-02 122457" src="https://github.com/user-attachments/assets/17c4ffad-7e64-45e0-9a37-f14663d9d206" />
+
+
 Create the file Rose.txt
+
+<img width="940" height="282" alt="Screenshot 2026-12-02 110104" src="https://github.com/user-attachments/assets/cc109f51-4dfa-4b4c-99fc-6872c90fc9cc" />
+
+
 
 ## COMMAND AND OUTPUT
 
 
 Create the file hello.txt using echo and redirection
 
-## COMMAND AND OUTPUT
+<img width="957" height="380" alt="Screenshot 2026-12-02 105913" src="https://github.com/user-attachments/assets/030aee9d-5a02-45ab-b9e9-5c4da601755a" />
+
+
+
+
+
+
 
 Copy the file hello.txt into the file hello1.txt
 
 ## COMMAND AND OUTPUT
 
+
+
+<img width="950" height="226" alt="Screenshot 2026-12-02 110017" src="https://github.com/user-attachments/assets/c68998e2-bfea-44d6-8698-c7d2bb85869c" />
+
+
+
 Remove the file hello1.txt
 
 ## COMMAND AND OUTPUT
 
+<img width="940" height="282" alt="Screenshot 2026-12-02 110104" src="https://github.com/user-attachments/assets/1276f45d-a9e7-4e08-a87b-5fd08263192e" />
+
+
+
 List out the file hello1.txt in the current directory
 
 ## COMMAND AND OUTPUT
+
+
+
+<img width="946" height="912" alt="Screenshot 2026-12-02 122631" src="https://github.com/user-attachments/assets/9d349fbf-3eee-4ad3-ba8f-644f8a5eb59d" />
+
+
 
 List out all the associated file extensions 
 
 ## COMMAND AND OUTPUT
 
 
+<img width="943" height="947" alt="Screenshot 2026-12-02 110136" src="https://github.com/user-attachments/assets/5ec16a38-937e-41b0-bd89-4b8560fbbd3d" />
+
+
 Compare the file hello.txt and rose.txt
 
 ## COMMAND AND OUTPUT
+
+
+<img width="942" height="223" alt="Screenshot 2026-12-02 110306" src="https://github.com/user-attachments/assets/cea7a4e6-08c1-43b8-8310-290637f30a12" />
+
+
 
 ## Exercise 2: Advanced Batch Scripting
 Create a batch file named on the desktop. The batch file need to have a variable assigned with a desired name for ex. name="John" and display as "Hello, John".
@@ -69,6 +110,8 @@ Create a batch file named on the desktop. The batch file need to have a variable
 
 
 ## OUTPUT
+
+
 
 
 
