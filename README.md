@@ -112,6 +112,7 @@ Create a batch file named on the desktop. The batch file need to have a variable
 ## OUTPUT
 
 
+<img width="672" height="162" alt="507397133-bf6f17e0-e07e-4942-bad8-0648fdd54ae2" src="https://github.com/user-attachments/assets/67532cf4-2112-4b52-bd36-445114b326df" />
 
 
 
@@ -128,6 +129,8 @@ Handle invalid inputs for the continuation prompt (Y/N) gracefully.
 ## OUTPUT
 
 
+<img width="583" height="165" alt="507397171-d1cd5844-0d94-4761-9a90-727ae05d1b34" src="https://github.com/user-attachments/assets/80d1d607-dc88-4f6e-a026-2e3cd9568dcd" />
+
 
 
 Write a batch file that uses a FOR loop to iterate over a sequence of numbers (1 to 5) and displays each number with the label Number:. The output should pause at the end.
@@ -137,6 +140,9 @@ Write a batch file that uses a FOR loop to iterate over a sequence of numbers (1
 
 ## OUTPUT
 
+
+
+<img width="627" height="208" alt="507397250-05ef6178-55e1-4a50-bc19-536271ee4ef9" src="https://github.com/user-attachments/assets/0b97e5a6-70d3-45df-a9da-33fc9f0e24ed" />
 
 
 
@@ -151,6 +157,11 @@ Expected Output (if the file exists):
 ## OUTPUT
 
 
+<img width="827" height="247" alt="507397355-f43d5a99-dbc9-4949-a6a4-e119a9eadbc3" src="https://github.com/user-attachments/assets/7079072e-e0f4-4d80-bf06-21377560e17c" />
+
+
+
+
 Write a batch script that displays a simple menu with three options:
 Say Hello – Displays the message Hello, World!
 Create a File – Creates a file named newfile.txt with the content This is a new file
@@ -159,6 +170,9 @@ The script should repeatedly display the menu until the user chooses to exit. Us
 
 
 ## OUTPUT
+
+
+<img width="662" height="412" alt="507397387-0d76467f-4e98-4c6b-be41-ea7bc647767e" src="https://github.com/user-attachments/assets/00da93b5-3b0d-4f73-b36a-9a353a327651" />
 
 
 
